@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VibeTunes — Lecteur Deezer</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1 id="app-title">VibeTunes</h1>
+    <form id="search-form" class="search" autocomplete="off">
+      <input id="search-input" type="search" placeholder="Rechercher (ex: lofi, pop, rock)..." aria-label="Rechercher des chansons" />
+      <button id="search-btn" type="submit" aria-label="Lancer la recherche">Rechercher</button>
+    </form>
+  </header>
+
+  <main class="container">
+    <section class="player" aria-label="Lecteur">
+      <img id="cover" src="" alt="Pochette de l'album" />
+      <div class="meta">
+        <h2 id="song-title">Titre</h2>
+        <p id="artist-name" class="muted">Artiste</p>
+      </div>
+
+      <div class="controls">
+        <button id="btn-play" aria-label="Lecture">▶</button>
+        <button id="btn-pause" aria-label="Pause">⏸</button>
+        <button id="btn-next" aria-label="Suivant">⏭</button>
+      </div>
+
+      <input id="progress" type="range" min="0" max="100" value="0" aria-label="Progression de lecture" />
+      <audio id="audio" preload="auto"></audio>
+    </section>
+
+    <section class="top" aria-label="Meilleurs titres">
+      <h3>Meilleurs titres</h3>
+      <div id="top-tracks" class="strip"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>Source : API Deezer (extraits 30s)</small>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
